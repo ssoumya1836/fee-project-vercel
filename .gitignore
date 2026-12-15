@@ -1,0 +1,56 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node dependencies
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor / OS files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+
+# Frontend dependencies and build
+Frontend/node_modules/
+Frontend/dist/
+
+# Environment variables and secrets
+.env
+.env.*
+Frontend/.env
+Frontend/.env.*
+Backend/.env
+Backend/.env.*
+!Frontend/.env.example
+
+# Backend private configuration
+Backend/*.properties
+
+# Dependencies and generated files
+node_modules/
+dist/
+
+# IDE files
+.vscode/
+
+Backend/bin/
